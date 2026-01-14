@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+
+  .ant-table-cell {
+    padding: 4px !important;
+    &, & > * {
+      font-size: 12px;
+    }
+  }
+  .ant-layout-sider {
+    * {
+      color: white;
+    }
+  }
+
+  .ant-menu {
+    &, * {
+      user-select: none;
+    }
+
+    &-item {
+      padding-left: 10px !important;
+    }
+
+    &-sub {
+      .ant-menu-item {
+        padding-left: 20px !important;
+      }
+    }
+
+    &-submenu-title {
+      padding-left: 10px !important;
+    }
+
+    &-submenu-arrow {
+      margin-right: -10px !important;
+    }
+  }
+
+  .ant-table-wrapper .ant-table-tbody .ant-table-row >.ant-table-cell-row-hover {
+    background: transparent !important;
+  }
+}

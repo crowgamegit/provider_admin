@@ -1,0 +1,81 @@
+{
+    "env": {
+    "browser": true,
+        "es2021": true,
+        "node": true
+},
+    "extends": [
+    "eslint:recommended",
+    "plugin:react/recommended",
+    "plugin:react-hooks/recommended",
+    "airbnb",
+    "airbnb/hooks"
+],
+    "parser": "@typescript-eslint/parser",
+    "parserOptions": {
+    "ecmaVersion": 2023,
+        "sourceType": "module",
+        "project": "./tsconfig.json"
+},
+    "plugins": [
+    "react",
+    "import"
+],
+    "rules": {
+    "react/jsx-filename-extension": [1, { "extensions": [".jsx", ".tsx"] }],
+        "react-hooks/rules-of-hooks": "error",
+        "react-hooks/exhaustive-deps": "warn",
+        "react/function-component-definition": "off",
+        "react/jsx-props-no-spreading": "off",
+        "import/extensions": "off",
+        "import/prefer-default-export": "off",
+        "class-methods-use-this": "off",
+        "camelcase": "off",
+        "no-use-before-define": "off",
+        "no-prototype-builtins": "off",
+        "no-restricted-syntax": "off",
+        "no-useless-escape": "off",
+        "jsx-a11y/click-events-have-key-events": "off",
+        "jsx-a11y/no-static-element-interactions": "off",
+        "jsx-a11y/no-noninteractive-tabindex": "off",
+        "no-plusplus": "off",
+        "react/no-array-index-key": "warn",
+        "react/prop-types": "warn",
+        "jsx-a11y/label-has-associated-control": "warn",
+        "jsx-a11y/no-noninteractive-element-interactions": "off",
+        "no-underscore-dangle": "warn",
+        "no-await-in-loop": "off",
+        "no-restricted-globals": "off",
+        "no-param-reassign": "off",
+        "react/jsx-no-useless-fragment": "warn",
+        "prefer-destructuring": "warn",
+        "no-mixed-operators": "off",
+        "jsx-a11y/media-has-caption": "warn",
+        "jsx-a11y/alt-text": "warn",
+        "import/no-extraneous-dependencies": "warn",
+        "react/require-default-props": "off",
+        "linebreak-style": "off",
+        "import/no-cycle": "warn",
+        "no-extra-boolean-cast": "off",
+        "global-require": "off",
+        "no-unused-vars": ["error", {
+            "argsIgnorePattern": "^_",
+            "varsIgnorePattern": "^_",
+            "caughtErrorsIgnorePattern": "^_"
+        }],
+        "react/no-unused-prop-types": ["error",
+        {
+            "ignore": ["key"]
+        }]
+},
+    "settings": {
+    "react": {
+        "version": "detect"
+    },
+    "import/resolver": {
+        "node": {
+            "extensions": [".js", ".jsx", ".ts", ".tsx"]
+        }
+    }
+}
+}
